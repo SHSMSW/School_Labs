@@ -1,0 +1,12 @@
+ Volume in drive C is OS
+ Volume Serial Number is C872-E31C
+
+ Directory of C:\Users\sarah\OneDrive\Desktop\gurl
+
+2023-10-06  04:54 PM    <DIR>          .
+2023-10-06  03:48 PM    <DIR>          ..
+2023-10-06  04:54 PM                 0 good.txt
+2023-10-06  10:53 AM    <DIR>          test1
+2023-10-06  04:53 PM                27 test2.txt
+               2 File(s)             27 bytes
+               3 Dir(s)  324,545,085,440 bytes free
